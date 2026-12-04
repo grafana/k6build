@@ -18,6 +18,6 @@ jobs:
     # keeps working if the org default GITHUB_TOKEN is restricted to read-only.
     permissions:
       contents: read
-    uses: grafana/k6-ci/.github/workflows/all.yml@7dc7a71c57a30eddd3f1591ee0cc5abaeedafa14 # main
+    uses: grafana/k6-ci/.github/workflows/all.yml@ff52ff5a1bd66bbe77bc9ed95e4fadedb3339f0f # main
     with:
       skip-extension-testing: true

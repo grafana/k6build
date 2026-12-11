@@ -1,5 +1,5 @@
-# Image generated on 2026-11-24
-ARG GO_IMAGE=golang:1.27.4-trixie@sha256:0265811751813d84b20ece57dc7af6c2f9832595c5e8dc3d138f05aca9f9bf28
+# Image generated on 2026-12-08
+ARG GO_IMAGE=golang:1.27.5-trixie@sha256:523e75d7317f946a01ec5c2be132f9b54a7440a23c82cc1c05410652921e8001
 FROM ${GO_IMAGE} AS builder
 
 WORKDIR /build

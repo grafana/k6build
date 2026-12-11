@@ -2,7 +2,7 @@ module github.com/grafana/k6build
 
 go 1.26.0
 
-toolchain go1.26.11
+toolchain go1.27.5
 
 retract (
 	v0.5.7 // corrupted cache
